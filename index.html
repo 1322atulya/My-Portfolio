@@ -11,29 +11,29 @@
 </head>
 <body>
 
-  <div class="loader" id="loader">
-    <div class="loader-inner">
-      <span class="loader-text">Loading Portfolio...</span>
-      <div class="loader-bar"><div class="loader-fill"></div></div>
-    </div>
-  </div>
+  
 
+  <!-- CUSTOM CURSOR -->
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-outline" id="cursorOutline"></div>
 
+  <!-- ============================
+       NAVBAR
+  ============================= -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>Alex<span class="logo-bracket">/&gt;</span></a>
+      <a href="#home" class="nav-logo"><span class="logo-bracket"</span>AS.<span class="logo-bracket"></span></a>
+
       <ul class="nav-links" id="navLinks">
         <li><a href="#home"         class="nav-link active">Home</a></li>
         <li><a href="#about"        class="nav-link">About</a></li>
         <li><a href="#skills"       class="nav-link">Skills</a></li>
-        <li><a href="#projects"     class="nav-link">Projects</a></li>
-        <li><a href="#experience"   class="nav-link">Experience</a></li>
         <li><a href="#education"    class="nav-link">Education</a></li>
-        <li><a href="#services"     class="nav-link">Services</a></li>
+        <li><a href="#projects"     class="nav-link">Projects</a></li>
+        <li><a href="#certificates"     class="nav-link">Achievements</a></li>
         <li><a href="#contact"      class="nav-link">Contact</a></li>
       </ul>
+
       <div class="nav-actions">
         <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
           <i class="fas fa-moon" id="themeIcon"></i>
@@ -45,200 +45,386 @@
     </div>
   </nav>
 
+  <!-- ============================
+       HERO SECTION
+  ============================= -->
   <section class="hero" id="home">
     <div class="hero-bg">
       <div class="shape shape-1"></div>
       <div class="shape shape-2"></div>
       <div class="hero-grid"></div>
     </div>
+
     <div class="hero-container">
+      <!-- Left Content -->
       <div class="hero-left">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          Available for Freelance Work
-        </div>
+        
+
         <div class="hero-title">
           <span class="hero-greeting">// Hello, World! 👋</span>
-          <h1 class="hero-name">Alex Johnson</h1>
+          <h1 class="hero-name">Atulya Singh</h1>
           <p class="hero-role">
             I'm a <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
           </p>
         </div>
+
         <p class="hero-desc">
-          Passionate developer crafting beautiful, functional web experiences.
-          I turn ideas into elegant digital solutions with clean code and creative design.
+          AI/ML enthusiast and Full Stack Developer skilled in building scalable web applications and intelligent systems. I work with modern technologies to create efficient, data-driven solutions to real-world problems.
         </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
-          <a href="#contact"  class="btn btn-outline"><i class="fas fa-paper-plane"></i> Hire Me</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-num" data-count="50">0</span>
-            <span class="stat-label">Projects Done</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num" data-count="30">0</span>
-            <span class="stat-label">Happy Clients</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num" data-count="4">0</span>
-            <span class="stat-label">Years Exp</span>
-          </div>
-        </div>
+
+        <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-paper-plane"></i> Get In Touch
+        </a>
+
+        <a href="#projects" class="btn btn-secondary">
+          <i class="fas fa-code"></i> View Projects
+        </a>
       </div>
+
+        
+      </div>
+
+      <!-- Right: Profile Image -->
       <div class="hero-right">
         <div class="profile-ring">
           <div class="ring ring-1"></div>
           <div class="ring ring-2"></div>
           <div class="profile-card">
-            <img src="profile.jpg" alt="Alex Johnson" class="profile-img"
-                 onerror="this.src='https://ui-avatars.com/api/?name=Alex+Johnson&size=300&background=1a6fff&color=fff&bold=true'" />
+            <img src="AS.jpeg" alt="Atulya Singh" class="profile-img"/>
           </div>
-          <div class="floating-tag tag-1"><i class="fab fa-react"></i> React Dev</div>
-          <div class="floating-tag tag-2"><i class="fas fa-paint-brush"></i> UI Designer</div>
+          <div class="floating-tag tag-1"><i class="fab fa-react"></i> ML Engineer</div>
+          <div class="floating-tag tag-2"><i class="fas fa-paint-brush"></i> Problem Solver</div>
           <div class="floating-tag tag-3"><i class="fas fa-code"></i> Clean Code</div>
         </div>
       </div>
     </div>
+
     <div class="scroll-hint">
       <span>Scroll Down</span>
       <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
     </div>
   </section>
 
-  <section class="section about-section" id="about">
-    <div class="container">
-      <div class="section-header" data-aos>
-        <span class="section-tag">Get To Know Me</span>
-        <h2 class="section-title">About <span class="highlight">Me</span></h2>
-        <div class="title-line"></div>
-      </div>
-      <div class="about-grid">
-        <div class="about-img-wrap" data-aos>
-          <div class="about-img-bg"></div>
-          <img src="profile.jpg" alt="About Alex" class="about-img"
-            onerror="this.src='https://ui-avatars.com/api/?name=Alex+Johnson&size=400&background=1a6fff&color=fff&bold=true'" />
-          <div class="about-badge"><i class="fas fa-star"></i> 4+ Years Experience</div>
-        </div>
-        <div class="about-content" data-aos data-aos-delay="150">
-          <h3 class="about-subtitle">Full Stack Developer & UI/UX Enthusiast</h3>
-          <p class="about-text">
-            Hi! I'm Alex, a passionate Full Stack Developer based in New York. I love building
-            web applications that are not only functional but also beautifully designed. I
-            specialize in React, Node.js, and modern CSS.
-          </p>
-          <p class="about-text">
-            When I'm not coding, I'm exploring new technologies, contributing to open source,
-            or designing UI concepts. I believe great software changes the world.
-          </p>
-          <div class="about-info-grid">
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-user"></i> Name</span>
-              <span class="info-value">Alex Johnson</span>
-            </div>
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
-              <span class="info-value">New York, USA</span>
-            </div>
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-envelope"></i> Email</span>
-              <span class="info-value">alex@gmail.com</span>
-            </div>
-            <div class="info-item">
-              <span class="info-label"><i class="fas fa-briefcase"></i> Status</span>
-              <span class="info-value status-available">Available</span>
-            </div>
-          </div>
-          <div class="about-actions">
-            <a href="https://github.com" target="_blank" class="social-btn github-btn"><i class="fab fa-github"></i> GitHub</a>
-            <a href="https://linkedin.com" target="_blank" class="social-btn linkedin-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="mailto:alex@gmail.com" class="social-btn email-btn"><i class="fas fa-envelope"></i> Email Me</a>
-            <a href="cv.pdf" download class="social-btn cv-btn" id="cvDownload"><i class="fas fa-download"></i> Download CV</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- ============================
+       ABOUT SECTION
+  ============================= -->
 
+  <section class="section about-section" id="about">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">Get To Know Me</span>
+      <h2 class="section-title">About <span class="highlight">Me</span></h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="about-center">
+
+      <h3 class="about-subtitle">
+        Full Stack Developer & Machine Learning Enthusiast
+      </h3>
+
+      <p class="about-text">
+        I am an aspiring AI/ML Engineer and Full Stack Developer focused on building scalable web applications and data-driven solutions. I enjoy solving real-world problems using clean code and modern technologies.
+      </p>
+
+      <p class="about-text">
+        Currently, I am working on projects involving web development and machine learning, aiming to combine both fields to build intelligent and impactful applications.
+      </p>
+
+
+      <!-- Links -->
+      <div class="about-actions center-actions">
+        <a href="https://github.com/1322atulya" target="_blank" class="social-btn github-btn">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/atu123/" target="_blank" class="social-btn linkedin-btn">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=atulyasingh121@gmail.com"
+           target="_blank" class="social-btn email-btn">
+          <i class="fas fa-envelope"></i> Email Me
+        </a>
+
+        <a href="assets/ASCV.pdf" target="_blank" class="social-btn cv-btn">
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============================
+       SKILLS SECTION
+  ============================= -->
   <section class="section skills-section" id="skills">
     <div class="container">
       <div class="section-header" data-aos>
-        <span class="section-tag">What I Know</span>
         <h2 class="section-title">My <span class="highlight">Skills</span></h2>
         <div class="title-line"></div>
       </div>
+
+      <!-- Tabs -->
       <div class="skills-tabs">
+        <button class="skill-tab" data-tab="ml">ML</button>
         <button class="skill-tab active" data-tab="frontend">Frontend</button>
         <button class="skill-tab" data-tab="backend">Backend</button>
         <button class="skill-tab" data-tab="tools">Tools</button>
       </div>
+
+      <!-- Machine Learning  -->
+      <div class="skills-panel" id="ml">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Numpy</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Pandas</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Scikit-learn</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">NLTK</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-lock"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">OpenCV</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frontend Panel -->
       <div class="skills-panel active" id="frontend">
         <div class="skills-grid">
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-html5"></i></div><div class="skill-info"><span class="skill-name">HTML5</span><span class="skill-percent">95%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="95"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div><div class="skill-info"><span class="skill-name">CSS3 / SASS</span><span class="skill-percent">90%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="90"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-js-square"></i></div><div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-percent">88%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="88"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-react"></i></div><div class="skill-info"><span class="skill-name">React.js</span><span class="skill-percent">85%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="85"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-vuejs"></i></div><div class="skill-info"><span class="skill-name">Vue.js</span><span class="skill-percent">75%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="75"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-wind"></i></div><div class="skill-info"><span class="skill-name">Tailwind CSS</span><span class="skill-percent">88%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="88"></div></div></div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">HTML5</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">CSS</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">JavaScript</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">React.js</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-wind"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Tailwind CSS</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
         </div>
       </div>
+
+      <!-- Backend Panel -->
       <div class="skills-panel" id="backend">
         <div class="skills-grid">
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-node-js"></i></div><div class="skill-info"><span class="skill-name">Node.js</span><span class="skill-percent">82%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="82"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-server"></i></div><div class="skill-info"><span class="skill-name">Express.js</span><span class="skill-percent">80%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="80"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-database"></i></div><div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-percent">78%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="78"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-database"></i></div><div class="skill-info"><span class="skill-name">MySQL</span><span class="skill-percent">75%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="75"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-python"></i></div><div class="skill-info"><span class="skill-name">Python</span><span class="skill-percent">70%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="70"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-lock"></i></div><div class="skill-info"><span class="skill-name">REST APIs</span><span class="skill-percent">85%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="85"></div></div></div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Node.js</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">MongoDB</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">MySQL</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Python</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-lock"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">REST APIs</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
         </div>
       </div>
+
+      
+
+      <!-- Tools Panel -->
       <div class="skills-panel" id="tools">
         <div class="skills-grid">
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><div class="skill-info"><span class="skill-name">Git & GitHub</span><span class="skill-percent">90%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="90"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-figma"></i></div><div class="skill-info"><span class="skill-name">Figma</span><span class="skill-percent">80%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="80"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fab fa-docker"></i></div><div class="skill-info"><span class="skill-name">Docker</span><span class="skill-percent">70%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="70"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-cloud"></i></div><div class="skill-info"><span class="skill-name">AWS / Cloud</span><span class="skill-percent">65%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="65"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-terminal"></i></div><div class="skill-info"><span class="skill-name">VS Code</span><span class="skill-percent">95%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="95"></div></div></div>
-          <div class="skill-card"><div class="skill-icon"><i class="fas fa-tasks"></i></div><div class="skill-info"><span class="skill-name">Jira / Agile</span><span class="skill-percent">75%</span></div><div class="skill-bar"><div class="skill-progress" data-percent="75"></div></div></div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Git & GitHub</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-figma"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Figma</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-docker"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Docker</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">AWS / Cloud</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">VS Code</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-tasks"></i></div>
+            <div class="skill-info">
+              <span class="skill-name">Agile</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" ></div></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS SECTION -->
-  <section class="section projects-section" id="projects">
+  <!--EDUCATION SECTION-->
+  <section class="section education-section" id="education">
+  <div class="container">
+
+    <div class="section-header">
+      <h2 class="section-title">My <span class="highlight">Academics</span></h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="education-grid">
+
+      <!-- 10th -->
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-school"></i></div>
+        <span class="edu-period">Class 10th</span>
+        <h3 class="edu-degree">High School</h3>
+        <p class="edu-school">Lucknow Public School, Lucknow, Uttar Pradesh</p>
+        <p class="edu-desc">Percentage: 70%</p>
+      </div>
+
+      <!-- 12th -->
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-school"></i></div>
+        <span class="edu-period">Class 12th</span>
+        <h3 class="edu-degree">Senior Secondary</h3>
+        <p class="edu-school">Lucknow Public School, Lucknow, Uttar Pradesh</p>
+        <p class="edu-desc">Percentage: 79%</p>
+      </div>
+
+      <!-- BTech -->
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+        <span class="edu-period">2023 – Present</span>
+        <h3 class="edu-degree">B.Tech (Computer Science)</h3>
+        <p class="edu-school">Lovely Professional University, Phagwara, Punjab</p>
+        <p class="edu-desc">Current CGPA: 6.6</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  <!-- ============================
+       PROJECTS SECTION
+  ============================= -->
+
+    <section class="section projects-section" id="projects">
     <div class="container">
       <div class="section-header" data-aos>
-        <span class="section-tag">What I've Built</span>
         <h2 class="section-title">My <span class="highlight">Projects</span></h2>
         <div class="title-line"></div>
       </div>
 
-      <div class="project-filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Web App</button>
-        <button class="filter-btn" data-filter="ui">UI/UX</button>
-        <button class="filter-btn" data-filter="mobile">Mobile</button>
-        <button class="filter-btn" data-filter="saas">SaaS</button>
-        <button class="filter-btn" data-filter="ai">AI / ML</button>
-        <button class="filter-btn" data-filter="3d">3D / XR</button>
-      </div>
 
       <div class="projects-grid">
 
         <!-- NEW PROJECT 1: Multi-Tenant SaaS Admin Dashboard -->
         <div class="project-card" data-category="saas" data-aos>
-          <span class="project-badge">New</span>
           <div class="project-img-wrap">
             <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80"
                  alt="SaaS Admin Dashboard" class="project-img" />
             <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
+            <a href="https://github.com/1322atulya/multi-tenant-saas" 
+              target="_blank" 
+              class="project-link">
+              <i class="fab fa-github"></i> Code
+            </a>
+
+            <a href="https://multi-tenant-saas-one.vercel.app/" class="project-link">
+              <i class="fas fa-external-link-alt"></i> Live
+            </a>
+            
+          </div>
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -254,14 +440,20 @@
 
         <!-- NEW PROJECT 2: Virtual Museum -->
         <div class="project-card" data-category="3d" data-aos data-aos-delay="100">
-          <span class="project-badge" style="background: linear-gradient(135deg,#7c3aed,#4f46e5);">3D / AR</span>
           <div class="project-img-wrap">
             <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=600&q=80"
                  alt="Virtual Museum" class="project-img" />
             <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
+            <a href="https://github.com/1322atulya/Virtual-Museum" 
+              target="_blank" 
+              class="project-link">
+              <i class="fab fa-github"></i> Code
+            </a>
+
+            <a href="https://virtual-museum-dun.vercel.app/" class="project-link">
+              <i class="fas fa-external-link-alt"></i> Live
+            </a>
+          </div>
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -277,14 +469,20 @@
 
         <!-- NEW PROJECT 3: AI Powered LMS -->
         <div class="project-card" data-category="ai" data-aos data-aos-delay="200">
-          <span class="project-badge" style="background: linear-gradient(135deg,#059669,#0891b2);">AI</span>
           <div class="project-img-wrap">
             <img src="https://images.unsplash.com/photo-1610484826967-09c5720778c7?w=600&q=80"
                  alt="AI LMS" class="project-img" />
             <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
+            <a href="https://github.com/1322atulya/Neuro-LMS" 
+              target="_blank" 
+              class="project-link">
+              <i class="fab fa-github"></i> Code
+            </a>
+
+            <a href="https://neuro-lms.vercel.app/" class="project-link">
+              <i class="fas fa-external-link-alt"></i> Live
+            </a>
+          </div>
           </div>
           <div class="project-body">
             <div class="project-tags">
@@ -298,326 +496,174 @@
           </div>
         </div>
 
-        <!-- ORIGINAL PROJECTS -->
-        <div class="project-card" data-category="web" data-aos>
-          <span class="project-badge">Featured</span>
-          <div class="project-img-wrap">
-            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80"
-                 alt="Project 1" class="project-img" />
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="p-tag">React</span>
-              <span class="p-tag">Node.js</span>
-              <span class="p-tag">MongoDB</span>
-            </div>
-            <h3 class="project-title">E-Commerce Platform</h3>
-            <p class="project-desc">Full-stack shopping platform with cart, payments, and admin dashboard.</p>
-          </div>
-        </div>
 
-        <div class="project-card" data-category="ui" data-aos data-aos-delay="100">
-          <div class="project-img-wrap">
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80"
-                 alt="Project 2" class="project-img" />
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="p-tag">Figma</span>
-              <span class="p-tag">React</span>
-              <span class="p-tag">CSS</span>
-            </div>
-            <h3 class="project-title">Analytics Dashboard</h3>
-            <p class="project-desc">Beautiful data visualization dashboard with real-time charts and reports.</p>
-          </div>
-        </div>
+      
+    </div>
+  </section>
 
-        <div class="project-card" data-category="mobile" data-aos data-aos-delay="200">
-          <div class="project-img-wrap">
-            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80"
-                 alt="Project 3" class="project-img" />
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="p-tag">React Native</span>
-              <span class="p-tag">Firebase</span>
-            </div>
-            <h3 class="project-title">Task Manager App</h3>
-            <p class="project-desc">Cross-platform mobile app for managing tasks and team collaboration.</p>
-          </div>
-        </div>
+  <section class="section certificates-section" id="certificates">
+  <div class="container">
 
-        <div class="project-card" data-category="web" data-aos data-aos-delay="100">
-          <div class="project-img-wrap">
-            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80"
-                 alt="Project 4" class="project-img" />
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="p-tag">Vue.js</span>
-              <span class="p-tag">Python</span>
-              <span class="p-tag">MySQL</span>
-            </div>
-            <h3 class="project-title">Blog Platform</h3>
-            <p class="project-desc">A feature-rich blogging platform with markdown support and SEO tools.</p>
-          </div>
-        </div>
+    <div class="section-header">
+      <h2 class="section-title">My <span class="highlight">Certificates</span></h2>
+      <div class="title-line"></div>
+    </div>
 
-        <div class="project-card" data-category="ui" data-aos data-aos-delay="200">
-          <div class="project-img-wrap">
-            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80"
-                 alt="Project 5" class="project-img" />
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="p-tag">Figma</span>
-              <span class="p-tag">Prototyping</span>
-            </div>
-            <h3 class="project-title">Finance App Design</h3>
-            <p class="project-desc">Complete UI/UX design for a personal finance tracking application.</p>
-          </div>
-        </div>
+    <div class="cert-grid">
 
-        <div class="project-card" data-category="web" data-aos data-aos-delay="300">
-          <div class="project-img-wrap">
-            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80"
-                 alt="Project 6" class="project-img" />
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
-              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="p-tag">Next.js</span>
-              <span class="p-tag">GraphQL</span>
-              <span class="p-tag">AWS</span>
-            </div>
-            <h3 class="project-title">AI Chat Application</h3>
-            <p class="project-desc">Real-time AI chat app powered by GPT API with user authentication.</p>
-          </div>
-        </div>
+      <!-- Certificate 1 -->
+      <div class="cert-card">
+        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+        <h3 class="cert-title">Oracle Generative AI</h3>
+        <p class="cert-org">Oracle Certification</p>
 
-      </div>
-
-      <div class="projects-cta" data-aos>
-        <a href="https://github.com" target="_blank" class="btn btn-outline">
-          <i class="fab fa-github"></i> View All on GitHub
+        <a href="https://drive.google.com/file/d/17TCWnKYbgZj9As9q6fsNiSapZ1dj8jAh/view?usp=sharing" 
+           target="_blank" 
+           class="cert-btn">
+          <i class="fas fa-external-link-alt"></i> View Certificate
         </a>
       </div>
-    </div>
-  </section>
 
-  <section class="section experience-section" id="experience">
-    <div class="container">
-      <div class="section-header" data-aos>
-        <span class="section-tag">Work History</span>
-        <h2 class="section-title">My <span class="highlight">Experience</span></h2>
-        <div class="title-line"></div>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item" data-aos>
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="tl-header">
-              <div><h3 class="tl-role">Senior Frontend Developer</h3><p class="tl-company"><i class="fas fa-building"></i> TechCorp Inc.</p></div>
-              <span class="tl-period">2022 – Present</span>
-            </div>
-            <p class="tl-desc">Led a team of 5 developers to build scalable React applications. Improved performance by 40% through code optimization and best practices.</p>
-            <div class="tl-tags"><span>React</span><span>TypeScript</span><span>AWS</span><span>GraphQL</span></div>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos data-aos-delay="100">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="tl-header">
-              <div><h3 class="tl-role">Full Stack Developer</h3><p class="tl-company"><i class="fas fa-building"></i> StartupXYZ</p></div>
-              <span class="tl-period">2020 – 2022</span>
-            </div>
-            <p class="tl-desc">Built full-stack features for a SaaS product from scratch. Developed REST APIs, managed databases, and deployed on AWS.</p>
-            <div class="tl-tags"><span>Node.js</span><span>MongoDB</span><span>Vue.js</span><span>Docker</span></div>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos data-aos-delay="200">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="tl-header">
-              <div><h3 class="tl-role">Junior Web Developer</h3><p class="tl-company"><i class="fas fa-building"></i> DigitalAgency Co.</p></div>
-              <span class="tl-period">2018 – 2020</span>
-            </div>
-            <p class="tl-desc">Developed responsive websites for clients across industries. Focused on HTML/CSS, JavaScript, and WordPress customization.</p>
-            <div class="tl-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WordPress</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <!-- Certificate 2 -->
+      <div class="cert-card">
+        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+        <h3 class="cert-title">Cloud Computing</h3>
+        <p class="cert-org">NPTEL</p>
 
-  <section class="section education-section" id="education">
-    <div class="container">
-      <div class="section-header" data-aos>
-        <span class="section-tag">Academic Background</span>
-        <h2 class="section-title">My <span class="highlight">Education</span></h2>
-        <div class="title-line"></div>
+        <a href="https://drive.google.com/file/d/1wqG8VNmI-uG-4EVRrVnl-1_m7nFhbWsL/view?usp=sharing" 
+           target="_blank" 
+           class="cert-btn">
+          <i class="fas fa-external-link-alt"></i> View Certificate
+        </a>
       </div>
-      <div class="education-grid">
-        <div class="edu-card" data-aos>
-          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-          <span class="edu-period">2014 – 2018</span>
-          <h3 class="edu-degree">B.Sc. Computer Science</h3>
-          <p class="edu-school"><i class="fas fa-university"></i> New York University</p>
-          <p class="edu-desc">Graduated with honors. Specialized in software engineering and web technologies. GPA: 3.8/4.0</p>
-          <div class="edu-tags"><span>Algorithms</span><span>Data Structures</span><span>Web Dev</span></div>
-        </div>
-        <div class="edu-card" data-aos data-aos-delay="100">
-          <div class="edu-icon"><i class="fas fa-certificate"></i></div>
-          <span class="edu-period">2020</span>
-          <h3 class="edu-degree">AWS Solutions Architect</h3>
-          <p class="edu-school"><i class="fas fa-award"></i> Amazon Web Services</p>
-          <p class="edu-desc">Professional certification for designing distributed systems on AWS cloud infrastructure.</p>
-          <div class="edu-tags"><span>Cloud</span><span>AWS</span><span>DevOps</span></div>
-        </div>
-        <div class="edu-card" data-aos data-aos-delay="200">
-          <div class="edu-icon"><i class="fas fa-medal"></i></div>
-          <span class="edu-period">2021</span>
-          <h3 class="edu-degree">React & Next.js Mastery</h3>
-          <p class="edu-school"><i class="fas fa-laptop"></i> Udemy / Online</p>
-          <p class="edu-desc">Completed advanced React course covering hooks, state management, testing, and Next.js SSR.</p>
-          <div class="edu-tags"><span>React</span><span>Next.js</span><span>Redux</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="section services-section" id="services">
-    <div class="container">
-      <div class="section-header" data-aos>
-        <span class="section-tag">What I Offer</span>
-        <h2 class="section-title">My <span class="highlight">Services</span></h2>
-        <div class="title-line"></div>
-      </div>
-      <div class="services-grid">
-        <div class="service-card" data-aos>
-          <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
-          <h3>Web Development</h3>
-          <p>Building fast, responsive, and scalable web applications using modern frameworks.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> React / Vue / Next.js</li>
-            <li><i class="fas fa-check-circle"></i> REST & GraphQL APIs</li>
-            <li><i class="fas fa-check-circle"></i> Performance Optimization</li>
-          </ul>
-        </div>
-        <div class="service-card" data-aos data-aos-delay="100">
-          <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
-          <h3>UI/UX Design</h3>
-          <p>Creating intuitive, beautiful interfaces that users love to interact with.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Wireframing & Prototyping</li>
-            <li><i class="fas fa-check-circle"></i> Figma Design Systems</li>
-            <li><i class="fas fa-check-circle"></i> User Research</li>
-          </ul>
-        </div>
-        <div class="service-card" data-aos data-aos-delay="200">
-          <div class="service-icon"><i class="fas fa-server"></i></div>
-          <h3>Backend Development</h3>
-          <p>Robust server-side solutions with secure APIs and database architecture.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Node.js / Python</li>
-            <li><i class="fas fa-check-circle"></i> MongoDB / MySQL</li>
-            <li><i class="fas fa-check-circle"></i> Authentication & Security</li>
-          </ul>
-        </div>
-        <div class="service-card" data-aos data-aos-delay="300">
-          <div class="service-icon"><i class="fas fa-cloud"></i></div>
-          <h3>Cloud & DevOps</h3>
-          <p>Deploying and managing cloud infrastructure for reliable, scalable apps.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> AWS / GCP Deployment</li>
-            <li><i class="fas fa-check-circle"></i> Docker & CI/CD</li>
-            <li><i class="fas fa-check-circle"></i> Server Management</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+      <!-- Certificate 3 -->
+      <div class="cert-card">
+        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+        <h3 class="cert-title">30+ hours Python Training</h3>
+        <p class="cert-org">CodeSprint</p>
 
+        <a href="https://drive.google.com/file/d/1MJz5lxf_DJpz1UPRGVIlyCVoajmXhzn4/view?usp=sharing" 
+           target="_blank" 
+           class="cert-btn">
+          <i class="fas fa-external-link-alt"></i> View Certificate
+        </a>
+      </div>
+
+      <!-- Certificate 4 -->
+      <div class="cert-card">
+        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+        <h3 class="cert-title">Communication Skills Enhancement</h3>
+        <p class="cert-org">LPU</p>
+
+        <a href="https://drive.google.com/file/d/1iPxpMYuzJN32o07lzjNAkEuXwAZafGIw/view?usp=sharing" 
+           target="_blank" 
+           class="cert-btn">
+          <i class="fas fa-external-link-alt"></i> View Certificate
+        </a>
+      </div>
+
+      <!-- Certificate 5 -->
+      <div class="cert-card">
+        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+        <h3 class="cert-title">DSA Training</h3>
+        <p class="cert-org">LPU</p>
+
+        <a href="https://drive.google.com/file/d/1hB53iUPzNSBtCd1ZzLVSgD-bXovPquMs/view?usp=sharing" 
+           target="_blank" 
+           class="cert-btn">
+          <i class="fas fa-external-link-alt"></i> View Certificate
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- ============================
+       CONTACT SECTION
+  ============================= -->
   <section class="section contact-section" id="contact">
     <div class="container">
       <div class="section-header" data-aos>
-        <span class="section-tag">Let's Talk</span>
+        <span class="section-tag">Get in Touch</span>
         <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
         <div class="title-line"></div>
-        <p class="section-sub">Have a project in mind? Let's build something great together.</p>
       </div>
+
       <div class="contact-wrapper">
+
+        <!-- LEFT: Info -->
         <div class="contact-left" data-aos>
+
+          <!-- Greeting Card -->
           <div class="contact-greet-card">
-            <img src="profile.jpg" alt="Alex" class="contact-greet-img"
-              onerror="this.src='https://ui-avatars.com/api/?name=Alex+Johnson&size=80&background=ffffff&color=1a6fff&bold=true'" />
+            <img
+              src="profile.jpg"
+              alt="Atulya"
+              class="contact-greet-img"
+              onerror="this.src='https://ui-avatars.com/api/?name=Alex+Johnson&size=80&background=ffffff&color=1a6fff&bold=true'"
+            />
             <div>
-              <h4>Hi, I'm Alex! 👋</h4>
-              <p>I usually reply within <strong>24 hours</strong>. Feel free to reach out!</p>
+              <h4>Hi, I'm Atulya! 👋</h4>
+              <p>Feel free to reach out!</p>
             </div>
             <span class="greet-dot"></span>
           </div>
+
+          <!-- Contact Info Cards -->
           <div class="contact-info-list">
             <div class="contact-info-item">
               <div class="ci-icon"><i class="fas fa-envelope"></i></div>
-              <div class="ci-text"><span class="ci-label">Email</span><a href="mailto:alex@gmail.com" class="ci-value">alex@gmail.com</a></div>
+              <div class="ci-text">
+                <span class="ci-label">Email</span>
+                <a href="mailto:atulyasingh121@gmail.com" class="ci-value">atulyasingh121@gmail.com</a>
+              </div>
             </div>
             <div class="contact-info-item">
               <div class="ci-icon"><i class="fas fa-phone"></i></div>
-              <div class="ci-text"><span class="ci-label">Phone</span><span class="ci-value">+1 (555) 123-4567</span></div>
+              <div class="ci-text">
+                <span class="ci-label">Phone</span>
+                <span class="ci-value">+91-8303668501</span>
+              </div>
             </div>
             <div class="contact-info-item">
               <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div class="ci-text"><span class="ci-label">Location</span><span class="ci-value">New York, USA</span></div>
+              <div class="ci-text">
+                <span class="ci-label">Location</span>
+                <span class="ci-value">Lucknow, Uttar Pradesh</span>
+              </div>
             </div>
-            <div class="contact-info-item">
-              <div class="ci-icon"><i class="fas fa-clock"></i></div>
-              <div class="ci-text"><span class="ci-label">Working Hours</span><span class="ci-value">Mon – Fri, 9AM – 6PM</span></div>
-            </div>
+            
           </div>
+
+          <!-- Social Icons -->
           <div class="contact-social-box">
             <p class="social-box-label">Find me on</p>
             <div class="social-icons-row">
               <a href="https://github.com"    target="_blank" class="soc-icon github"   title="GitHub">   <i class="fab fa-github"></i></a>
               <a href="https://linkedin.com"  target="_blank" class="soc-icon linkedin" title="LinkedIn"> <i class="fab fa-linkedin-in"></i></a>
-              <a href="https://twitter.com"   target="_blank" class="soc-icon twitter"  title="Twitter">  <i class="fab fa-twitter"></i></a>
-              <a href="https://instagram.com" target="_blank" class="soc-icon insta"    title="Instagram"><i class="fab fa-instagram"></i></a>
-              <a href="https://dribbble.com"  target="_blank" class="soc-icon dribbble" title="Dribbble"> <i class="fab fa-dribbble"></i></a>
             </div>
           </div>
         </div>
+
+        <!-- RIGHT: Form -->
         <div class="contact-right" data-aos data-aos-delay="150">
           <div class="contact-form-box">
+
+            <!-- Editor top bar -->
             <div class="form-topbar">
               <span class="ftb-dot red"></span>
               <span class="ftb-dot yellow"></span>
               <span class="ftb-dot green"></span>
               <span class="ftb-label">send_message.js</span>
             </div>
+
             <form id="contactForm" class="cform" novalidate>
+              <!-- Row 1: Name + Email -->
               <div class="cform-row">
                 <div class="cform-group">
                   <label for="c-name"><i class="fas fa-user"></i> Your Name</label>
@@ -628,31 +674,32 @@
                   <input type="email" id="c-email" placeholder="alex@gmail.com" required />
                 </div>
               </div>
+
+              <!-- Row 2: Subject -->
               <div class="cform-group">
                 <label for="c-subject"><i class="fas fa-tag"></i> Subject</label>
                 <input type="text" id="c-subject" placeholder="Project Inquiry / Collaboration..." required />
               </div>
-              <div class="cform-group">
-                <label for="c-budget"><i class="fas fa-dollar-sign"></i> Budget <span class="opt-tag">optional</span></label>
-                <select id="c-budget">
-                  <option value="not-specified">Select budget range</option>
-                  <option value="under-500">Under $500</option>
-                  <option value="500-2000">$500 – $2,000</option>
-                  <option value="2000-5000">$2,000 – $5,000</option>
-                  <option value="5000+">$5,000+</option>
-                </select>
-              </div>
+
+              <!-- Row 4: Message -->
               <div class="cform-group">
                 <label for="c-message"><i class="fas fa-comment-dots"></i> Message</label>
                 <div class="textarea-wrap">
-                  <textarea id="c-message" rows="5" placeholder="Tell me about your project, timeline, and goals..." required></textarea>
+                  <textarea id="c-message" rows="5"
+                    placeholder="Ask freely about projects or other inquiries" required></textarea>
                   <span class="char-count" id="charCount">0 / 500</span>
                 </div>
               </div>
+
+              <!-- Alert box -->
               <div class="form-alert" id="formAlert" style="display:none;"></div>
+
+              <!-- Submit -->
               <button type="submit" class="btn-send" id="sendBtn">
                 <span class="send-text"><i class="fas fa-paper-plane"></i> Send Message</span>
-                <span class="send-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                <span class="send-loading" style="display:none;">
+                  <i class="fas fa-spinner fa-spin"></i> Sending...
+                </span>
               </button>
             </form>
           </div>
@@ -661,11 +708,14 @@
     </div>
   </section>
 
+  <!-- ============================
+       FOOTER
+  ============================= -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <span class="nav-logo"><span class="logo-bracket">&lt;</span>Alex<span class="logo-bracket">/&gt;</span></span>
+          <span class="nav-logo"><span class="logo-bracket"></span>Atulya Singh<span class="logo-bracket"></span></span>
           <p>Building digital experiences that matter.</p>
         </div>
         <div class="footer-links">
@@ -676,8 +726,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Alex Johnson. All rights reserved.</p>
-        <p>Made with <i class="fas fa-heart" style="color:#ef4444"></i> and lots of ☕</p>
+        <p>&copy; 2025 Atulya Singh. All rights reserved.</p>
       </div>
     </div>
   </footer>
